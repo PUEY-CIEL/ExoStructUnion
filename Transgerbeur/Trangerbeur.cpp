@@ -29,6 +29,11 @@ union UContenu {
     SRouleau rouleauCasier;
 };
 
+struct SContenu{
+    SPalette paletteCasier;
+    SRouleau rouleauCasier;
+};
+
 
 struct SCasier {
     int px;
@@ -72,6 +77,15 @@ int main() {
         { 0, 0, VIDE },
         c2
     };
+    
+    cout << "Taille de ro1 (SRouleau) : " << sizeof(ro1) << " octets" << endl;
+    cout << "Taille de pa1 (SPalette) : " << sizeof(pa1) << " octets" << endl;
+    cout << "Taille de etatC1 (EEtat) : " << sizeof(etatC1) << " octets" << endl;
+    cout << "Taille de cont (UContenu) : " << sizeof(cont) << " octets" << endl;
+    cout << "Taille de c1 (SCasier) : " << sizeof(c1) << " octets" << endl;
+    cout << "Taille de c2 (SCasier) : " << sizeof(c2) << " octets" << endl;
+    cout << "Taille de tabCasier (SCasier[]) : " << sizeof(tabCasier) << " octets" << endl;
+
 
     return 0; 
 }
