@@ -83,7 +83,7 @@ int main() {
     cout << "Taille de etatC1 (EEtat) : " << sizeof(etatC1) << " octets" << endl;
     cout << "Taille de cont (UContenu) : " << sizeof(cont) << " octets" << endl;
     cout << "Taille de c1 (SCasier) : " << sizeof(c1) << " octets" << endl;
-    cout << "Taille de c2 (SCasier) : " << sizeof(c2) << " octets" << endl;
+    cout << "Taille de c2 (SCasier) : " << sizeof(c2) << " octets" << endl; 
     cout << "Taille de tabCasier (SCasier[]) : " << sizeof(tabCasier) << " octets" << endl; 
 
 
