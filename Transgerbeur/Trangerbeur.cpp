@@ -30,7 +30,7 @@ union UContenu {
 };
 
 struct SContenu{
-    SPalette paletteCasier;
+    SPalette paletteCasier; 
     SRouleau rouleauCasier;
 };
 
