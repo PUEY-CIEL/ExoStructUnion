@@ -1,12 +1,11 @@
 #include <iostream>
-#include <stdlib.h>
 
 using namespace std;
 
-int main()
-{
-	cout << "GestionEmployes" << endl;
+// Commit #7 : Structure pour les dates
+struct SDate {
+    int jour;
+    int mois;
+    int annee;
+};
 
-
-	return(0);
-}
