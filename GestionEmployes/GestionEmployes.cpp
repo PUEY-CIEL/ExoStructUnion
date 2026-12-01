@@ -7,5 +7,5 @@ struct SDate {
     int jour;
     int mois;
     int annee;
-};
+}; 
 
