@@ -53,7 +53,7 @@ int main() {
     
     SEmploye emp2;
     cout << "\n[Saisie d'un nouvel employe]" << endl;
-    saisirEmploye(emp2);
+    saisirEmploye(emp2); 
     afficherEmploye(emp2);
 
     return 0; 
