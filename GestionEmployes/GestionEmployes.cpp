@@ -18,7 +18,7 @@ struct SEmploye {
 };
 
 
-void saisirEmploye(SEmploye& emp) {
+void saisirEmploye(SEmploye& emp) { 
     cout << "Nom : ";
     cin >> emp.nom;
 
